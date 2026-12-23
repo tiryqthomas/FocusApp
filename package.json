@@ -1,0 +1,34 @@
+{
+  "name": "focusapp",
+  "productName": "Focus",
+  "version": "0.1.0",
+  "description": "Desktop focus timer with a floating task window",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.tiryqthomas.focusapp",
+    "files": [
+      "src/**",
+      "package.json"
+    ],
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
